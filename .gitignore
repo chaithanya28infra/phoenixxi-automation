@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/season_history.db
+data/scorecard_cache/
+outputs/*.html

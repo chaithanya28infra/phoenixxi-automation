@@ -1,0 +1,8 @@
+# Pinned ranges for reproducible installs (adjust if your Python needs newer wheels).
+streamlit>=1.39.0,<2
+selenium>=4.27.0,<5
+webdriver-manager>=4.0.2,<5
+beautifulsoup4>=4.12.3,<5
+pandas>=2.2.0,<3
+lxml>=5.3.0,<6
+pytest>=8.3.0,<9
